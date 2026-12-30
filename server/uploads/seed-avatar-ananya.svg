@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <linearGradient id="av" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5b21b6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="120" fill="url(#av)"/>
+  <circle cx="185" cy="58" r="46" fill="#ffffff" opacity="0.1"/>
+  <circle cx="55" cy="190" r="36" fill="#000000" opacity="0.16"/>
+  <text x="120" y="140" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="78" font-weight="800">AI</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090714"/>
+      <stop offset="55%" stop-color="#191033"/>
+      <stop offset="100%" stop-color="#0d091c"/>
+    </linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9333ea"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  
+      <path d="M0 320 Q200 240 400 320 T800 320 V500 H0Z" fill="#9333ea" opacity="0.22"/>
+      <path d="M0 365 Q220 290 440 365 T800 350 V500 H0Z" fill="#ec4899" opacity="0.26"/>
+      <circle cx="650" cy="120" r="95" fill="#9333ea" opacity="0.18"/>
+      <circle cx="650" cy="120" r="52" fill="#ec4899" opacity="0.25"/>
+  <rect x="52" y="48" width="158" height="36" rx="18" fill="#9333ea" opacity="0.28" stroke="#ec4899" stroke-opacity="0.6"/>
+  <text x="72" y="71" fill="#f5f3ff" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" letter-spacing="1.2">ART &amp; DESIGN</text>
+  <text x="52" y="220" fill="#f5f3ff" font-family="system-ui, -apple-system, sans-serif" font-size="44" font-weight="800">Neon Banyan Mural</text>
+  <text x="52" y="264" fill="#c4b5fd" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="500">18ft acrylic &amp; UV pigment street art in Mylapore</text>
+  <line x1="52" y1="438" x2="210" y2="438" stroke="url(#g)" stroke-width="4" stroke-linecap="round"/>
+  <text x="748" y="444" text-anchor="end" fill="#a78bfa" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700">KalaiConnect Proof</text>
+</svg>

@@ -1,0 +1,29 @@
+{
+  "name": "kalaiconnect",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KalaiConnect — Your Talent, Your Opportunity",
+  "scripts": {
+    "dev": "concurrently -k -n API,WEB -c magenta,cyan \"node server/server.js\" \"vite --config client/vite.config.js\"",
+    "start": "node server/server.js",
+    "build": "vite build --config client/vite.config.js",
+    "server": "node server/server.js",
+    "client": "vite --config client/vite.config.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "lucide-react": "^0.469.0",
+    "multer": "^2.5.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "vite": "^6.0.5"
+  }
+}
